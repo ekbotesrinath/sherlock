@@ -57,7 +57,7 @@ Style: line length 100 (E501 on), Google docstrings, double quotes.
 ## CI
 
 `.github/workflows/ci.yml` runs on every push/PR: pytest on Python 3.11
-and 3.12, ruff (lint + format check), mypy (blocking), gitleaks (secret
+and 3.15, ruff (lint + format check), mypy (blocking), gitleaks (secret
 scanning), and pip-audit (dependency vulnerabilities).
 
 ## Console Scripts & Make Targets

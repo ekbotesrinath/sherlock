@@ -162,7 +162,7 @@ sherlock/                        # repo root
 │   ├── copilot-instructions.md  # agent-team rules, report format
 │   ├── agents/                  # 7 agent definitions
 │   ├── skills/                  # 8 domain skills
-│   └── workflows/ci.yml         # pytest (3.11+3.12), ruff, mypy, gitleaks, pip-audit
+│   └── workflows/ci.yml         # pytest (3.11+3.15), ruff, mypy, gitleaks, pip-audit
 ├── docs/                        # this documentation tree
 ├── tests/                       # 800+ tests, pytest -n auto
 └── .sherlock/                   # runtime state (gitignored; see security.md)
